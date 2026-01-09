@@ -12,9 +12,8 @@ Simple Chrome extension (Manifest V3) that adds a popup with user profile fields
 ## How to load locally (unpacked)
 
 1. Open `chrome://extensions/` in Chrome
-2. Enable Developer Mode (top-right)
-3. Click "Load unpacked" and select this repository's folder `job-autofill-extension`
-4. Open any page with a form (or `test_pages/test-form.html`), click the extension icon → "Autofill Form"
+2. Click "Load unpacked" and select this repository's folder `job-autofill-extension`
+3. Open any page with a form (or `test_pages/test-form.html`), click the extension icon → "Autofill Form"
 
 ## Notes on detection logic
 
